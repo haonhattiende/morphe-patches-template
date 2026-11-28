@@ -15,7 +15,7 @@ val offlineDownloaderPatch = bytecodePatch(
     compatibleWith(COMPATIBILITY_TIEMTRUYEN)
 
     // Đảm bảo bạn đã đóng gói các class helper (OfflineDownloader, AuthHeaderCache, NetworkTrace) vào file extension này
-    extendWith("extensions/tiemtruyen.mpe")
+    extendWith("extensions/extension.mpe")
 
     execute {
         // 1 & 2. Hook NetworkingModule.sendRequestInternal
